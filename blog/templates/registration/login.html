@@ -1,0 +1,22 @@
+
+{% extends 'blog/base.html' %}
+
+{% block content %}
+    <h2>Login</h2>
+
+    {% if form.errors %}
+        <p>Your username and password didn't match.
+           Please try again.</p>
+    {% endif %}
+
+    <form method="POST" action="{% url 'login' %}">
+        {% csrf_token %}
+        {{ form.as_p }}
+
+        <input type="hidden" name="next" value="{{ next }}">
+
+        <button type="submit" class="btn btn-secondary">
+            Login
+        </button>
+    </form>
+{% endblock %}

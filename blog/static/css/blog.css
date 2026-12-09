@@ -66,3 +66,35 @@ h1, h2, h3, h4 {
     color: #ffffff;
     background-color: #C25100;
 }
+
+body {
+    background-color: #ffffff;
+}
+
+.page-header {
+    background-color: #C25100;
+}
+
+.page-header .top-menu {
+    color: #ffffff;
+}
+
+.top-menu button {
+    font-size: 16px;
+}
+
+.comment {
+    margin: 20px 0 20px 20px;
+    padding: 15px;
+    background-color: #f8f9fa;
+    border-left: 3px solid #C25100;
+    border-radius: 5px;
+}
+
+.comment .btn {
+    margin-right: 5px;
+}
+
+.comment strong {
+    color: #333333;
+}
